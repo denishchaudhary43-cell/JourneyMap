@@ -10,6 +10,7 @@ import Flights from './Pages/Flights'
 import Hotels from './Pages/Hotels'
 import Bus from './Pages/Bus'
 import TopPicks from './Pages/TopPicks'
+import Footer from './Components/Footer'
 
 function App() {
   return (
@@ -28,6 +29,7 @@ function App() {
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
       </Routes>
+      <Footer />
     </div>
   )
 }

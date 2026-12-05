@@ -103,34 +103,7 @@ function Home() {
             ))}
           </div>
         </section>
-
-        <section id="why-us" className="bg-[#18352f] px-5 py-20 text-white sm:px-8 sm:py-24">
-          <div className="mx-auto grid max-w-7xl gap-10 md:grid-cols-2 md:items-center">
-            <div>
-              <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#d7f06a]">Travel your way</p>
-              <h2 className="mt-4 max-w-xl text-3xl font-bold tracking-tight sm:text-5xl">
-                Less scrolling. More meaningful journeys.
-              </h2>
-            </div>
-            <div>
-              <p className="leading-8 text-white/75">
-                JourneyMap brings inspiration and planning together, so you can spend less time figuring out where to go and more time enjoying the way there.
-              </p>
-              <a href="/contact" className="mt-7 inline-flex rounded-full bg-[#d7f06a] px-6 py-3 font-bold text-[#18352f] transition hover:bg-white">
-                Start planning
-              </a>
-            </div>
-          </div>
-        </section>
       </main>
-
-      <footer className="flex flex-col gap-3 px-5 py-8 text-sm text-[#60716b] sm:flex-row sm:items-center sm:justify-between sm:px-8">
-        <a href="/" className="text-lg font-bold text-[#18352f]">
-          journey<span className="text-[#738536]">map</span>
-        </a>
-        <p>Find your somewhere. Make the journey yours.</p>
-        <a href="/contact" className="font-semibold text-[#18352f] hover:underline">Get in touch</a>
-      </footer>
     </div>
   )
 }

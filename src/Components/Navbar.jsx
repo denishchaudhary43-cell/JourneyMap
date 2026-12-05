@@ -13,7 +13,7 @@ function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-[#18352f]/10 bg-[#f7f6f1]/95 text-[#18352f] shadow-sm backdrop-blur">
-      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-5 py-3 sm:px-8">
+      <div className="flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-3 sm:px-8">
         <div className="flex items-center">
           <a href="/" className="text-2xl font-bold tracking-tight">
             Journey<span className="text-[#738536]">map</span>
