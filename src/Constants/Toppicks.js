@@ -1,0 +1,77 @@
+const topPicks = [
+  {
+    name: 'Pokhara',
+    country: 'Nepal',
+    type: 'Lakeside escape',
+    description: 'Slow down by the lake with the Annapurna range on the horizon.',
+    image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=85',
+    alt: 'Himalayan mountain scenery in Nepal',
+  },
+  {
+    name: 'Jaipur',
+    country: 'India',
+    type: 'Culture and color',
+    description: 'Explore pink-hued streets, historic forts, and lively local markets.',
+    image: 'https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=1200&q=85',
+    alt: 'Historic palace architecture in Jaipur',
+  },
+  {
+    name: 'Great Wall',
+    country: 'China',
+    type: 'A landmark journey',
+    description: 'Walk a remarkable stretch of history across the mountain ridges.',
+    image: 'https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1200&q=85',
+    alt: 'The Great Wall of China winding over green hills',
+  },
+]
+
+const popularPlaces = [
+  {
+    name: 'Kathmandu',
+    country: 'Nepal',
+    type: 'City and heritage',
+    description: 'Discover temple squares, neighborhood cafes, and Himalayan culture.',
+    image: 'https://images.unsplash.com/photo-1605640840605-14ac1855827b?auto=format&fit=crop&w=1000&q=85',
+    alt: 'Traditional temple architecture in Kathmandu',
+  },
+  {
+    name: 'Chitwan',
+    country: 'Nepal',
+    type: 'Wildlife and nature',
+    description: 'Trade the city for forests, open grasslands, and quiet riverbanks.',
+    image: 'https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1000&q=85',
+    alt: 'Wildlife in a green natural landscape',
+  },
+  {
+    name: 'Agra',
+    country: 'India',
+    type: 'History and architecture',
+    description: 'See the Taj Mahal and explore the stories of the Mughal era.',
+    image: 'https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1000&q=85',
+    alt: 'The Taj Mahal reflected in its surrounding water',
+  },
+  {
+    name: 'Goa',
+    country: 'India',
+    type: 'Coastal break',
+    description: 'Make time for sandy shores, laid-back villages, and coastal food.',
+    image: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=85',
+    alt: 'Palm-lined beach on the coast of Goa',
+  },
+  {
+    name: 'Shanghai',
+    country: 'China',
+    type: 'City lights',
+    description: 'Experience riverside views, modern city life, and historic lanes.',
+    image: 'https://images.unsplash.com/photo-1537531383496-f4749b33f182?auto=format&fit=crop&w=1000&q=85',
+    alt: 'Shanghai skyline across the river',
+  },
+  {
+    name: 'Zhangjiajie',
+    country: 'China',
+    type: 'Mountain landscapes',
+    description: 'Find dramatic sandstone peaks and winding paths through the park.',
+    image: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1000&q=85',
+    alt: 'Dramatic mountain landscape with forested ridges',
+  },
+]
