@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import { popularPlaces, topPicks } from '../Constants/Toppicks'
 
 const countries = ['All places', 'Nepal', 'India', 'China']
 

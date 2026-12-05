@@ -1,4 +1,4 @@
-const topPicks = [
+export const topPicks = [
   {
     name: 'Pokhara',
     country: 'Nepal',
@@ -25,7 +25,7 @@ const topPicks = [
   },
 ]
 
-const popularPlaces = [
+export const popularPlaces = [
   {
     name: 'Kathmandu',
     country: 'Nepal',
