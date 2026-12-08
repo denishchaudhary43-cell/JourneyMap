@@ -13,9 +13,6 @@ function Contact() {
       <div className="mx-auto grid max-w-6xl overflow-hidden rounded-3xl border border-[#dce6dc] bg-white shadow-xl shadow-[#18352f]/10 md:grid-cols-2">
         <div className="flex flex-col justify-between bg-[#18352f] p-8 text-white sm:p-12">
           <div>
-            <div className="mb-6 inline-flex rounded-full border border-[#d7f06a]/40 px-4 py-1 text-sm font-medium text-[#d7f06a]">
-              Get in touch
-            </div>
             <h1 className="max-w-md text-4xl font-bold leading-tight sm:text-5xl">
               Let's plan your next journey.
             </h1>
