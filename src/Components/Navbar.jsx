@@ -15,17 +15,17 @@ function Navbar() {
     <header className="sticky top-0 z-50 border-b border-[#18352f]/10 bg-[#f7f6f1]/95 text-[#18352f] shadow-sm backdrop-blur">
       <div className="flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-3 sm:px-8">
         <div className="flex items-center">
-          <a href="/" className="text-2xl font-bold tracking-tight">
+          <Link to="/" onClick={closeMenu} className="text-2xl font-bold tracking-tight">
             Journey<span className="text-[#738536]">map</span>
-          </a>
+          </Link>
         </div>
 
         <nav className="hidden items-center gap-6 text-sm font-semibold lg:flex" aria-label="Main navigation">
           {NavLinks.map((link) => (
             <div key={link.label}>
-              <a href={link.href} className="transition hover:text-[#738536]">
+              <Link to={link.href} className="transition hover:text-[#738536]">
                 {link.label}
-              </a>
+              </Link>
             </div>
           ))}
 
@@ -43,13 +43,13 @@ function Navbar() {
               <div className="absolute left-0 top-full mt-3 min-w-40 rounded-xl border border-slate-200 bg-white p-2 text-sm shadow-lg">
                 {CategoryLinks.map((category) => (
                   <div key={category.label}>
-                    <a
-                      href={category.href}
+                    <Link
+                      to={category.href}
                       onClick={() => setCategoriesOpen(false)}
                       className="block rounded-lg px-3 py-2.5 hover:bg-[#edf1df]"
                     >
                       {category.label}
-                    </a>
+                    </Link>
                   </div>
                 ))}
               </div>
@@ -99,13 +99,13 @@ function Navbar() {
             <nav className="flex flex-col gap-1" aria-label="Mobile navigation">
               {NavLinks.map((link) => (
                 <div key={link.label}>
-                  <a
-                    href={link.href}
+                  <Link
+                    to={link.href}
                     onClick={closeMenu}
                     className="block rounded-lg px-3 py-2.5 font-semibold hover:bg-[#edf1df]"
                   >
                     {link.label}
-                  </a>
+                  </Link>
                 </div>
               ))}
               <div>
@@ -122,13 +122,13 @@ function Navbar() {
                   <div className="ml-3 border-l border-[#18352f]/15 pl-3">
                     {CategoryLinks.map((category) => (
                       <div key={category.label}>
-                        <a
-                          href={category.href}
+                        <Link
+                          to={category.href}
                           onClick={closeMenu}
                           className="block rounded-lg px-3 py-2.5 text-sm hover:bg-[#edf1df]"
                         >
                           {category.label}
-                        </a>
+                        </Link>
                       </div>
                     ))}
                   </div>

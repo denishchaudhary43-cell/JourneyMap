@@ -11,14 +11,28 @@ import Hotels from './Pages/Hotels'
 import Bus from './Pages/Bus'
 import TopPicks from './Pages/TopPicks'
 import Footer from './Components/Footer'
+import { useEffect } from 'react'
+import { useLocation } from 'react-router-dom'
+import Hero from './Pages/Hero'
+
+function ScrollToTop() {
+  const { pathname } = useLocation()
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' })
+  }, [pathname])
+
+  return null
+}
 
 function App() {
   return (
     <div>
+      <ScrollToTop />
       <Navbar />
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/home" element={<Home />} />
+        <Route path="/" element={<Hero />} />
+        <Route path="/home" element={<Hero />} />
         <Route path="/usestate" element={<Usestate />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/about" element={<About />} />

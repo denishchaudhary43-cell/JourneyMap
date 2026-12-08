@@ -1,13 +1,18 @@
-import React from 'react'
+import Home from './Home'
+import About from './About'
+import TopPicks from './TopPicks'
+import Flights from './Flights'
+import Hotels from './Hotels'
+import Bus from './Bus'
+import Contact from './Contact'
 
 function Hero() {
   return (
-    <>
-    <Home/>
-    <About/>
-    <Contact/>
-    <TopPicks/>
-    </>
+    <main>
+      <Home />
+      <About />
+      <Contact />
+    </main>
   )
 }
 

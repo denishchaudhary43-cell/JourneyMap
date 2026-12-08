@@ -63,7 +63,7 @@ export const popularPlaces = [
     country: 'China',
     type: 'City lights',
     description: 'Experience riverside views, modern city life, and historic lanes.',
-    image: 'https://images.unsplash.com/photo-1537531383496-f4749b33f182?auto=format&fit=crop&w=1000&q=85',
+    image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXQUih4JnqmdTfUYGAYGxyIV5cXgQw8j75oFkEfhVW8r0JjaHFsuPh8KM&s=10',
     alt: 'Shanghai skyline across the river',
   },
   {

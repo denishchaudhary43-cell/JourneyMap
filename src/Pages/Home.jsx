@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+
 const destinations = [
   {
     name: 'Fewa Lake',
@@ -14,10 +16,10 @@ const destinations = [
     alt: 'Traditional Hill station surrounded by lush greenery',
   },
   {
-    name: 'China Tower',
+    name: 'Shanghai Tower',
     country: 'China',
-    detail: 'Architectural marvels',
-    image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaNMnI1J1-mZKrW9hRBBI7Jf8FzvrH6ruUazYFYX5nkQ&s=10',
+    detail: 'Modern architecture marvels',
+    image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXQUih4JnqmdTfUYGAYGxyIV5cXgQw8j75oFkEfhVW8r0JjaHFsuPh8KM&s=10',
     alt: 'Modern tower with a unique design in a coastal city',
   },
 ]
@@ -50,14 +52,21 @@ function Home() {
                 <a href="#destinations" className="rounded-full bg-[#d7f06a] px-7 py-3.5 font-bold text-[#18352f] transition hover:bg-white">
                   Discover destinations
                 </a>
-                <a href="/contact" className="rounded-full border border-white/60 px-7 py-3.5 font-semibold text-white transition hover:bg-white/10">
+                <Link to="/contact" className="rounded-full border border-white/60 px-7 py-3.5 font-semibold text-white transition hover:bg-white/10">
                   Plan a trip with us
-                </a>
+                </Link>
               </div>
             </div>
           </div>
-          <div className="absolute bottom-7 right-8 hidden text-sm text-white/75 md:block">
-            Make room for wonder
+        </section>
+        <section className="bg-[#edf1df] px-5 py-12 sm:px-8">
+          <div className="mx-auto max-w-4xl rounded-3xl border border-[#18352f]/10 bg-white px-6 py-8 text-center shadow-sm sm:px-10">
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#738536]">
+              Acknowledgment
+            </p>
+            <p className="mt-4 text-lg leading-8 text-[#18352f] sm:text-xl">
+              I am able to do this project with the guidance of our respected Ajay Shrestha sir. I am grateful to him for his support and guidance throughout the project. 
+            </p>
           </div>
         </section>
 
@@ -91,18 +100,20 @@ function Home() {
                     <h3 className="text-xl font-bold">{destination.name}</h3>
                     <p className="mt-1 text-sm text-[#738078]">{destination.country}</p>
                   </div>
-                  <a
-                    href="/contact"
+                  <Link
+                    to="/contact"
                     aria-label={`Plan a trip to ${destination.name}`}
                     className="flex h-11 w-11 items-center justify-center rounded-full bg-[#edf1df] text-xl transition hover:bg-[#d7f06a]"
                   >
                     <span aria-hidden="true">↗</span>
-                  </a>
+                  </Link>
                 </div>
               </article>
             ))}
           </div>
         </section>
+
+        
       </main>
     </div>
   )

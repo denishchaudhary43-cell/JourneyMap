@@ -53,14 +53,14 @@ function Footer() {
           <div>
             <h2 className="text-2xl font-bold">Get In Touch</h2>
             <p className="mt-4 max-w-sm leading-7 text-slate-300">
-              Have a question or a trip idea? We&apos;d love to hear from you.
+              Have a question or a trip idea? We'd love to hear from you.
             </p>
             <p className="mt-4 text-sm text-slate-400">Exploring Nepal, India, or China?</p>
             <Link
               to="/contact"
               className="mt-6 inline-flex rounded-full bg-blue-600 px-6 py-3 font-semibold text-white transition hover:bg-blue-500"
             >
-              Let&apos;s talk
+              Let's talk
             </Link>
           </div>
 
