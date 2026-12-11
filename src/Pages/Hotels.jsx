@@ -6,7 +6,7 @@ const sampleHotels = [
     name: 'JourneyMap Mountain Lodge',
     type: 'Scenic boutique stay',
     rating: '4.8',
-    rate: '$88',
+    rate: 'Rs. 88',
     image: 'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=85',
     alt: 'Hotel pool beside a modern resort',
   },
@@ -14,7 +14,7 @@ const sampleHotels = [
     name: 'JourneyMap City Retreat',
     type: 'Comfortable city stay',
     rating: '4.6',
-    rate: '$64',
+    rate: 'Rs. 64',
     image: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1000&q=85',
     alt: 'Resort accommodation surrounded by tropical greenery',
   },
@@ -235,10 +235,6 @@ function Hotels() {
                 <p className="text-sm text-[#60716b]">
                   {checkIn} to {checkOut} · {guests} {guests === '1' ? 'guest' : 'guests'} · {rooms} {rooms === '1' ? 'room' : 'rooms'}
                 </p>
-              </div>
-
-              <div className="mb-5 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm leading-6 text-amber-900">
-                Demo information only: properties and nightly rates are examples, not live availability. Booking is not connected.
               </div>
 
               <div className="grid gap-5 md:grid-cols-2">

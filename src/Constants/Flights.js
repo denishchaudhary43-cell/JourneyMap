@@ -32,7 +32,7 @@ export const sampleFlights = [
     arrival: '11:15',
     duration: '2h 45m',
     stops: 'Direct',
-    fare: '$120',
+    fare: 'Rs. 1,200',
   },
   {
     name: 'JourneyMap Saver',
@@ -41,6 +41,6 @@ export const sampleFlights = [
     arrival: '19:35',
     duration: '5h 25m',
     stops: '1 stop',
-    fare: '$95',
+    fare: 'Rs. 95',
   },
 ]

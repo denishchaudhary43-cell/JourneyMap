@@ -1,4 +1,4 @@
-const sampleBuses = [
+export const sampleBuses = [
   {
     name: 'JourneyMap Coach Demo',
     service: 'JM 12',
@@ -6,7 +6,7 @@ const sampleBuses = [
     arrival: '12:30',
     duration: '4h 30m',
     seat: 'Standard seat',
-    fare: '$12',
+    fare: 'Rs. 12',
   },
   {
     name: 'JourneyMap Express Demo',
@@ -15,6 +15,6 @@ const sampleBuses = [
     arrival: '13:45',
     duration: '3h 30m',
     seat: 'Comfort seat',
-    fare: '$18',
+    fare: 'Rs. 18',
   },
 ]

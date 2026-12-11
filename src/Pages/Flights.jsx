@@ -179,7 +179,6 @@ function Flights() {
             <div aria-live="polite">
               <div className="mb-6 flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
                 <div>
-                  <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#738536]">Sample results</p>
                   <h2 className="mt-2 text-2xl font-bold sm:text-3xl">
                     {selectedOrigin.city} to {selectedDestination.city}
                   </h2>
@@ -187,10 +186,6 @@ function Flights() {
                 <p className="text-sm text-[#60716b]">
                   {date} · {passengers} {passengers === '1' ? 'traveler' : 'travelers'}
                 </p>
-              </div>
-
-              <div className="mb-5 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm leading-6 text-amber-900">
-                Demo information only: schedules and fares are examples, not live availability. Booking is not connected.
               </div>
 
               <div className="grid gap-4">

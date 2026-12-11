@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { sampleBuses } from '../Constants/Bus'
 import { destinationsByCountry } from '../Constants/Flights'
 
 function formatLocalDate(date) {
@@ -189,10 +190,6 @@ function Bus() {
                 <p className="text-sm text-[#60716b]">
                   {date} · {passengers} {passengers === '1' ? 'passenger' : 'passengers'}
                 </p>
-              </div>
-
-              <div className="mb-5 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm leading-6 text-amber-900">
-                Demo information only: routes, times, and fares are examples, not live availability. Booking is not connected.
               </div>
 
               <div className="grid gap-4">
